@@ -1,0 +1,38 @@
+/* Body Styling */
+body {
+    background-color: #bbe959;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading Styling */
+h1 {
+    color: red;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    
+}
+
+/* Paragraph Styling */
+p {
+    background-color: yellow;
+    color: #333;
+    padding: 15px;
+    margin: 15px auto;
+    width: 60%;
+    border-radius: 8px;
+    font-size: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Hover Effect */
+p:hover {
+    background-color: #ff9800;
+    color: white;
+    cursor: pointer;
+}
